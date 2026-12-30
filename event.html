@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event &mdash; Devinee Amin</title>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <header>
+        <nav class="main-nav">
+            <div class="nav-brand">
+                <a href="index.html">Devinee Amin</a>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="event.html" class="active" aria-current="page">Event</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+            <button type="button" class="mobile-menu-toggle" aria-controls="nav-menu" aria-expanded="false">Menu</button>
+        </nav>
+    </header>
+
+    <main class="gallery-container" aria-label="Event photography">
+        <div class="gallery-grid gallery-grid--event">
+            <button type="button" class="gallery-item" aria-label="View event photograph 1">
+                <img src="images/event/DSC_0616.jpg" alt="Event photograph 1" width="2048" height="1365" loading="eager">
+            </button>
+            <button type="button" class="gallery-item" aria-label="View event photograph 2">
+                <img src="images/event/DSC_0717.jpg" alt="Event photograph 2" width="2048" height="1365" loading="eager">
+            </button>
+            <button type="button" class="gallery-item" aria-label="View event photograph 3">
+                <img src="images/event/DSC_0892.jpg" alt="Event photograph 3" width="2048" height="1365" loading="eager">
+            </button>
+            <button type="button" class="gallery-item" aria-label="View event photograph 4">
+                <img src="images/event/DSCF1750.jpg" alt="Event photograph 4" width="2048" height="1365" loading="lazy">
+            </button>
+            <button type="button" class="gallery-item" aria-label="View event photograph 5">
+                <img src="images/event/DSCF1774.jpg" alt="Event photograph 5" width="2048" height="1365" loading="lazy">
+            </button>
+            <button type="button" class="gallery-item" aria-label="View event photograph 6">
+                <img src="images/event/DSCF2703.jpg" alt="Event photograph 6" width="2048" height="1365" loading="lazy">
+            </button>
+            <button type="button" class="gallery-item" aria-label="View event photograph 7">
+                <img src="images/event/DSCF3475.jpg" alt="Event photograph 7" width="2048" height="1365" loading="lazy">
+            </button>
+            <button type="button" class="gallery-item" aria-label="View event photograph 8">
+                <img src="images/event/DSCF3525.jpg" alt="Event photograph 8" width="2048" height="1365" loading="lazy">
+            </button>
+            <button type="button" class="gallery-item" aria-label="View event photograph 9">
+                <img src="images/event/DSCF3988.jpg" alt="Event photograph 9" width="2048" height="1365" loading="lazy">
+            </button>
+            <button type="button" class="gallery-item" aria-label="View event photograph 10">
+                <img src="images/event/DSCF4030.jpg" alt="Event photograph 10" width="2048" height="1365" loading="lazy">
+            </button>
+            <button type="button" class="gallery-item" aria-label="View event photograph 11">
+                <img src="images/event/DSCF4082.jpg" alt="Event photograph 11" width="2048" height="1365" loading="lazy">
+            </button>
+            <button type="button" class="gallery-item" aria-label="View event photograph 12">
+                <img src="images/event/DSCF4273-2.jpg" alt="Event photograph 12" width="2048" height="1365" loading="lazy">
+            </button>
+        </div>
+    </main>
+
+    <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" tabindex="-1">
+        <button type="button" class="lightbox-close" aria-label="Close photo viewer">&times;</button>
+        <button type="button" class="lightbox-prev" aria-label="Previous photo">&#8249;</button>
+        <button type="button" class="lightbox-next" aria-label="Next photo">&#8250;</button>
+        <div class="lightbox-content">
+            <img id="lightbox-image" alt="">
+        </div>
+        <div class="lightbox-counter" aria-live="polite">
+            <span id="current-image">1</span> / <span id="total-images">0</span>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

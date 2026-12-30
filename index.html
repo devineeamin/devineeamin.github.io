@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Photography Portfolio</title>
+    <title>Home &mdash; Devinee Amin</title>
     <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
 </head>
@@ -14,69 +14,55 @@
             <div class="nav-brand">
                 <a href="index.html">Devinee Amin</a>
             </div>
-            <ul class="nav-menu">
-                <li><a href="index.html" class="active">Home</a></li>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+                <li><a href="event.html">Event</a></li>
                 <li><a href="about.html">About</a></li>
             </ul>
-            <button class="mobile-menu-toggle">Menu</button>
+            <button type="button" class="mobile-menu-toggle" aria-controls="nav-menu" aria-expanded="false">Menu</button>
         </nav>
     </header>
 
-    <!-- Photo Gallery -->
-    <main class="gallery-container">
-        <div class="gallery-grid">
-            <!-- Replace these with your actual images -->
-            <div class="gallery-item">
-                <img src="images/chess.JPG" alt="Photo 1" loading="lazy">
-            </div>
-            <div class="gallery-item">
-                <img src="images/miller_soccer.JPG" alt="Photo 2" loading="lazy">
-            </div>
-            <div class="gallery-item">
-                <img src="images/fruit_stand_flag.JPG" alt="Photo 3" loading="lazy">
-            </div>
-            <div class="gallery-item">
-                <img src="images/allen_vigil.JPG" alt="Photo 5" loading="lazy">
-            </div>
-            <div class="gallery-item">
-                <img src="images/ba_india.JPG" alt="Photo 6" loading="lazy">
-            </div>
-            <div class="gallery-item">
-                <img src="images/bookstore.JPG" alt="Photo 6" loading="lazy">
-            </div>
-            <div class="gallery-item">
-                <img src="images/deep_india.JPG" alt="Photo 6" loading="lazy">
-            </div>
-            <div class="gallery-item">
-                <img src="images/dada_newspaper.JPG" alt="Photo 6" loading="lazy">
-            </div>
-            <div class="gallery-item">
-                <img src="images/maze_fair.JPG" alt="Photo 6" loading="lazy">
-            </div>
-            <div class="gallery-item">
-                <img src="images/seagulls.JPG" alt="Photo 6" loading="lazy">
-            </div>
-            <div class="gallery-item">
-                <img src="images/mitra_miller.JPG" alt="Photo 6" loading="lazy">
-            </div>
-            <div class="gallery-item">
-                <img src="images/blue_window.JPG" alt="Photo 6" loading="lazy">
-            </div>
-            <div class="gallery-item">
-                <img src="images/gilroy_mountains.JPG" alt="Photo 6" loading="lazy">
-            </div>
+    <main class="gallery-container" aria-label="Home photography">
+        <div class="gallery-grid gallery-grid--home">
+            <button type="button" class="gallery-item" aria-label="View chess">
+                <img src="images/home/chess.jpg" alt="Chess" width="2048" height="1365" loading="eager">
+            </button>
+            <button type="button" class="gallery-item" aria-label="View allen vigil">
+                <img src="images/home/allen_vigil.jpg" alt="Allen vigil" width="2048" height="1365" loading="eager">
+            </button>
+            <button type="button" class="gallery-item" aria-label="View india">
+                <img src="images/home/ba_india.jpg" alt="India" width="2048" height="1365" loading="eager">
+            </button>
+            <button type="button" class="gallery-item" aria-label="View fourth of july">
+                <img src="images/home/july_fourth.jpg" alt="Fourth of July" width="2048" height="1365" loading="lazy">
+            </button>
+            <button type="button" class="gallery-item" aria-label="View maze fair">
+                <img src="images/home/maze_fair.jpg" alt="Maze fair" width="2048" height="1365" loading="lazy">
+            </button>
+            <button type="button" class="gallery-item" aria-label="View no kings">
+                <img src="images/home/no_kings.jpg" alt="No Kings" width="2048" height="1365" loading="lazy">
+            </button>
+            <button type="button" class="gallery-item" aria-label="View seagulls">
+                <img src="images/home/seagulls.jpg" alt="Seagulls" width="2048" height="1365" loading="lazy">
+            </button>
+            <button type="button" class="gallery-item" aria-label="View sunset">
+                <img src="images/home/sunset.jpg" alt="Sunset" width="2048" height="1365" loading="lazy">
+            </button>
+            <button type="button" class="gallery-item" aria-label="View taj mahal">
+                <img src="images/home/taj_mahal.jpg" alt="Taj Mahal" width="2048" height="1365" loading="lazy">
+            </button>
         </div>
     </main>
 
-    <!-- Lightbox Modal -->
-    <div id="lightbox" class="lightbox">
-        <button class="lightbox-close">&times;</button>
-        <button class="lightbox-prev">‹</button>
-        <button class="lightbox-next">›</button>
+    <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" tabindex="-1">
+        <button type="button" class="lightbox-close" aria-label="Close photo viewer">&times;</button>
+        <button type="button" class="lightbox-prev" aria-label="Previous photo">&#8249;</button>
+        <button type="button" class="lightbox-next" aria-label="Next photo">&#8250;</button>
         <div class="lightbox-content">
-            <img id="lightbox-image" src="" alt="">
+            <img id="lightbox-image" alt="">
         </div>
-        <div class="lightbox-counter">
+        <div class="lightbox-counter" aria-live="polite">
             <span id="current-image">1</span> / <span id="total-images">0</span>
         </div>
     </div>

@@ -13,18 +13,22 @@
             <div class="nav-brand">
                 <a href="index.html">Devinee Amin</a>
             </div>
-            <ul class="nav-menu">
+            <ul class="nav-menu" id="nav-menu">
                 <li><a href="index.html">Home</a></li>
-                <li><a href="about.html" class="active">About</a></li>
+                <li><a href="event.html">Event</a></li>
+                <li><a href="about.html" class="active" aria-current="page">About</a></li>
             </ul>
-            <button class="mobile-menu-toggle">Menu</button>
+            <button type="button" class="mobile-menu-toggle" aria-controls="nav-menu" aria-expanded="false">Menu</button>
         </nav>
     </header>
 
-    <main class="gallery-container">
-        <p style="max-width:500px; margin-bottom:1rem;">Devinee Amin is an event and documentary photographer based in the San Francisco Bay Area. </p>
-        <p style="max-width:500px;">Email: devinee12@gmail.com</p>
-        <p style="max-width:500px;">Instagram: @devineephoto</p>
+    <main class="gallery-container about-layout">
+        <img class="about-photo" src="images/about/DSCF3450.jpg" alt="Devinee Amin">
+        <div class="about-text">
+            <p class="about-bio">Devinee is photographer based in the San Francisco Bay Area. </p>
+            <p>Email: devinee12@gmail.com</p>
+            <p>Instagram: @devineephoto</p>
+        </div>
     </main>
 
     <script src="script.js"></script>
